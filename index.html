@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trivia Game</title>
+    <link href="styles.css" rel="stylesheet">
+</head>
+
+<body>
+    <div id="main-container">
+        <section id="playerSetup">
+            <h1>Welcome to the Trivia Battle Game</h1>
+            <label for="player1"><b>Player 1</b></label>
+            <input type="text" id="player1" name="player1" placeholder="Enter Your Name" required>
+            <label for="player2"><b>Player 2</b></label>
+            <input type="text" id="player2" name="player2" placeholder="Enter Your Name" required>
+            <button id="startBtn">Start Game</button>
+        </section>
+
+        <section id="categoryScreen" style="display: none;">
+            <h2>Select a Category</h2>
+            <div id="categories"></div>
+            <button id="startRoundBtn">Start Round</button>
+        </section>
+
+        <section id="gameplayScreen" style="display: none;">
+            <h2 id="roundInfo"></h2>
+            <p id="turnInfo"></p>
+            <p id="scoreInfo"></p>
+            <p id="difficultyInfo"></p>
+            <h3 id="questionText"></h3>
+            <div id="options"></div>
+            <button id="nextBtn" disabled>Next</button>
+        </section>
+
+        <section id="roundSummaryScreen" style="display: none;">
+            <h2>Round Summary</h2>
+            <p id="roundScoreInfo"></p>
+            <button id="nextRoundBtn">Next Round</button>
+            <button id="endGameBtn">End Game</button>
+        </section>
+
+        <section id="finalResultScreen" style="display: none;">
+            <h2>Final Result</h2>
+
+            <p id="finalScoreInfo"></p>
+            <h3 id="winnerInfo"></h3>
+
+            <button onclick="location.reload()">Restart Game</button>
+        </section>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
